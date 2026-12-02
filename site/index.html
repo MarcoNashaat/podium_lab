@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podium Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Podium Lab</h1><p id="status">Loading race data…</p></header>
+<main id="app" hidden>
+  <section class="hero">
+    <p id="round"></p>
+    <h2 id="race"></h2>
+    <p id="circuit"></p>
+    <p id="countdown"></p>
+    <dl id="facts"></dl>
+  </section>
+  <section id="history-section">
+    <h3>Circuit history</h3>
+    <dl id="stats"></dl>
+    <div class="scroll"><table id="winners"></table></div>
+  </section>
+  <div class="grid">
+    <section><h3>Driver standings</h3><div class="scroll"><table id="drivers"></table></div></section>
+    <section><h3>Constructor standings</h3><div class="scroll"><table id="teams"></table></div></section>
+  </div>
+  <section><h3>Form: last 5 races</h3><div class="scroll"><table id="form"></table></div></section>
+</main>
+<footer>
+  <p>Data from <a href="https://github.com/f1db/f1db">F1DB</a>, licensed under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; statistics are calculated by this site.</p>
+  <p>Unofficial fan site. Not affiliated with or endorsed by Formula 1, the FIA or any team.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
