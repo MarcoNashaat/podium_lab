@@ -16,6 +16,13 @@
     <p id="countdown"></p>
     <dl id="facts"></dl>
   </section>
+  <section id="prediction" hidden>
+    <h3>Predicted podium</h3>
+    <p id="pred-note" class="muted"></p>
+    <ol id="podium"></ol>
+    <div class="scroll"><table id="chances"></table></div>
+    <p id="pred-baseline" class="muted"></p>
+  </section>
   <section id="history-section">
     <h3>Circuit history</h3>
     <dl id="stats"></dl>
@@ -26,6 +33,15 @@
     <section><h3>Constructor standings</h3><div class="scroll"><table id="teams"></table></div></section>
   </div>
   <section><h3>Form: last 5 races</h3><div class="scroll"><table id="form"></table></div></section>
+  <section id="record" hidden>
+    <h3>Model track record</h3>
+    <p class="muted">Correct podium drivers out of 3, compared with a simple baseline.</p>
+    <h4>Published before the race</h4>
+    <p id="live-empty" class="muted">No finished races with a published prediction yet.</p>
+    <div class="scroll"><table id="live"></table></div>
+    <h4>Backtest on past seasons (not published at the time)</h4>
+    <div class="scroll"><table id="backtest"></table></div>
+  </section>
 </main>
 <footer>
   <p>Data from <a href="https://github.com/f1db/f1db">F1DB</a>, licensed under
@@ -33,5 +49,6 @@
   <p>Unofficial fan site. Not affiliated with or endorsed by Formula 1, the FIA or any team.</p>
 </footer>
 <script src="app.js"></script>
+<script src="predict.js"></script>
 </body>
 </html>

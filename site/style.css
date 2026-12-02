@@ -18,3 +18,12 @@ th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); 
 th { font-size:.85rem; font-weight:500; }
 a { color:var(--accent); }
 footer { font-size:.85rem; }
+.muted { color:var(--muted); font-size:.9rem; }
+#podium { list-style:none; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:8px; align-items:end; }
+#podium li { display:flex; flex-direction:column; align-items:center; text-align:center; border:1px solid var(--line); border-top:4px solid var(--accent); border-radius:8px; padding:12px 6px; overflow-wrap:anywhere; min-width:0; }
+#podium .p1 { order:2; padding-block:28px; }
+#podium .p2 { order:1; padding-block:18px; }
+#podium .p3 { order:3; }
+#podium span, #podium small { color:var(--muted); }
+#podium b { font-size:1.5rem; color:var(--accent); }
+.bar { height:5px; background:var(--accent); border-radius:3px; min-width:2px; }
