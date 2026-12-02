@@ -1,0 +1,23 @@
+[
+  {
+    "race": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
+    "version": "early",
+    "driverIds": [
+      "max-verstappen",
+      "kimi-antonelli",
+      "lando-norris"
+    ],
+    "drivers": [
+      "Max Verstappen",
+      "Kimi Antonelli",
+      "Lando Norris"
+    ],
+    "baselineIds": [
+      "kimi-antonelli",
+      "max-verstappen",
+      "george-russell"
+    ],
+    "madeAt": "2026-12-02T23:48:24+00:00"
+  }
+]
