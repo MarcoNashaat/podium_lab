@@ -35,3 +35,12 @@ nav a:hover, nav a[aria-current] { background:var(--card); color:var(--accent); 
 .play-card strong { color:var(--accent); }
 html { scroll-behavior:smooth; }
 @media (max-width:480px) { nav { gap:2px; } .bar-top > nav a { padding:6px 7px; font-size:.9rem; } }
+.shop-banner { display:flex; flex-wrap:wrap; align-items:center; gap:12px 20px; padding:14px 20px; margin-bottom:16px; border-radius:12px; background:#101218; border:1px solid var(--line); color:#f6efdf; text-decoration:none; }
+.shop-banner:hover, .shop-banner:focus-visible { border-color:var(--accent); }
+.shop-banner svg { flex:none; }
+.shop-banner span { display:flex; flex-direction:column; flex:1 1 180px; }
+.shop-banner strong { font-size:1.25rem; text-transform:uppercase; letter-spacing:.04em; }
+.shop-banner small { color:var(--muted); }
+.shop-banner i { width:120px; height:10px; margin-top:6px; background:linear-gradient(#ffc233 0 2px, transparent 2px 4px, #f57a1f 4px 6px, transparent 6px 8px, #e8383f 8px); }
+.shop-banner b { color:var(--accent); }
+@media (max-width:480px) { nav:not(#tabs) { gap:0; justify-content:space-between; width:100%; } .bar-top > nav a { padding:6px 4px; font-size:.84rem; white-space:nowrap; } }

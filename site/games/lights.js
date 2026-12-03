@@ -30,6 +30,7 @@ Games.lights = (root, opts = {}) => {
     } else {
       after.replaceChildren(button("Try again", start, "primary"));
       if (!falseStart) after.append(Core.shareButton(`My start reaction: ${Core.seconds(ms)}. Can you beat it?`));
+      after.append(Core.merch());
     }
   }
 

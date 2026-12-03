@@ -47,7 +47,7 @@ Games.pit = (root, opts = {}) => {
     msg.textContent = `${Core.seconds(ms)} · ${mistakes} mistake${mistakes === 1 ? "" : "s"}` +
       (Core.best("pit", Math.round(ms)) ? " · new best!" : "");
     if (opts.onDone) after.replaceChildren(button("Continue", () => opts.onDone(ms), "primary"));
-    else after.replaceChildren(button("Again", start, "primary"), Core.shareButton(`My pit stop: ${Core.seconds(ms)}. Can you beat it?`));
+    else after.replaceChildren(button("Again", start, "primary"), Core.shareButton(`My pit stop: ${Core.seconds(ms)}. Can you beat it?`), Core.merch());
   }
 
   scope.on(document, "keydown", (e) => {

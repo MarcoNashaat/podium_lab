@@ -47,7 +47,7 @@ Games.weekend = (root) => {
       .forEach(([k, v]) => list.append(make("div", {}, make("dt", { textContent: k }), make("dd", { textContent: seconds(v) }))));
     area.replaceChildren(make("p", { className: "big", textContent: `Total ${seconds(total)}${record ? " · new best!" : ""}` }), list,
       make("div", { className: "row" }, button("Race again", intro, "primary"),
-        Core.shareButton(`My race weekend total: ${seconds(total)}. Can you beat it?`)));
+        Core.shareButton(`My race weekend total: ${seconds(total)}. Can you beat it?`), Core.merch()));
   }
   intro();
   return () => stop();

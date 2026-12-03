@@ -57,6 +57,11 @@ const Core = {
     else if (navigator.clipboard) navigator.clipboard.writeText(`${text} ${url}`).then(() => done("Copied"), () => done("Could not copy"));
     else done("Sharing not supported");
   },
+  /** Quiet store link shown under a finished game. */
+  merch() {
+    return Core.make("a", { className: "merch", textContent: "Box box. Grab the merch ↗", target: "_blank", rel: "noopener",
+      href: "https://www.teepublic.com/lic/6PXuE1c41kI" });
+  },
   shareButton(text) {
     const b = Core.button("Share result", () => Core.share(text, b));
     return b;

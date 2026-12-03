@@ -22,3 +22,5 @@ canvas.tall { max-width:420px; margin:auto; background:#252830; }
 .touch button { min-height:64px; padding:6px; touch-action:none; -webkit-touch-callout:none; }
 .touch.two { grid-template-columns:1fr 1fr; max-width:420px; margin-inline:auto; }
 #records dl { margin:0 0 12px; }
+.merch { width:fit-content; font-weight:600; }
+.row > .merch { flex-basis:100%; }

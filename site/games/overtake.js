@@ -51,7 +51,7 @@ Games.overtake = (root) => {
   function crash() {
     running = false;
     msg.textContent = `Crash! You passed ${score}.` + (Core.best("overtake", score, false) && score ? " New best!" : "");
-    controls.replaceChildren(button("Again", start, "primary"), Core.shareButton(`I passed ${score} cars in Overtake. Can you beat it?`));
+    controls.replaceChildren(button("Again", start, "primary"), Core.shareButton(`I passed ${score} cars in Overtake. Can you beat it?`), Core.merch());
   }
 
   const g = canvas.getContext("2d");

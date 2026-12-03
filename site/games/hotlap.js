@@ -124,7 +124,7 @@ Games.hotlap = (root, opts = {}) => {
     else {
       const fastest = Math.min(...car.laps);
       controls.replaceChildren(button("Race again", reset, "primary"),
-        Core.shareButton(`My best ${mode} lap: ${Core.seconds(fastest)}. Can you beat it?`));
+        Core.shareButton(`My best ${mode} lap: ${Core.seconds(fastest)}. Can you beat it?`), Core.merch());
     }
   }
 
