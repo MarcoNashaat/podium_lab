@@ -7,7 +7,12 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>Podium Lab</h1><p id="status">Loading race data…</p></header>
+<header>
+  <div class="bar-top"><h1>Podium Lab</h1>
+    <nav><a href="index.html" aria-current="page">Next race</a><a href="#prediction">Prediction</a><a href="#standings">Standings</a><a href="games.html">Games</a></nav>
+  </div>
+  <p id="status">Loading race data…</p>
+</header>
 <main id="app" hidden>
   <section class="hero">
     <p id="round"></p>
@@ -23,12 +28,13 @@
     <div class="scroll"><table id="chances"></table></div>
     <p id="pred-baseline" class="muted"></p>
   </section>
+  <a class="play-card" href="games.html"><strong>Play the games</strong><span>Race Weekend, Hot Lap, Lights Out and more →</span></a>
   <section id="history-section">
     <h3>Circuit history</h3>
     <dl id="stats"></dl>
     <div class="scroll"><table id="winners"></table></div>
   </section>
-  <div class="grid">
+  <div class="grid" id="standings">
     <section><h3>Driver standings</h3><div class="scroll"><table id="drivers"></table></div></section>
     <section><h3>Constructor standings</h3><div class="scroll"><table id="teams"></table></div></section>
   </div>

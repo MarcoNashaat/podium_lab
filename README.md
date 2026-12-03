@@ -31,3 +31,8 @@ Static motorsport fan site. A scheduled GitHub Action downloads F1DB, builds JSO
   and F1DB driver ids in grid order. The ids are printed in the `predict.py` step of each run. Commit and push.
 - `history/predictions.json` is committed by the workflow. Run `git pull` before you push.
 - Only predictions made before race day (UTC) are recorded.
+
+## Games
+`site/games.html` with scripts in `site/games/`. Plain JavaScript and Canvas, no build step.
+Personal bests and ghost laps stay in each visitor's browser (`localStorage`).
+The game's wet or dry setting is picked from the next race date; it is not a weather forecast.

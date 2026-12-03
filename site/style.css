@@ -27,3 +27,11 @@ footer { font-size:.85rem; }
 #podium span, #podium small { color:var(--muted); }
 #podium b { font-size:1.5rem; color:var(--accent); }
 .bar { height:5px; background:var(--accent); border-radius:3px; min-width:2px; }
+.bar-top { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; }
+nav { display:flex; flex-wrap:wrap; gap:4px; }
+nav a { color:var(--text); text-decoration:none; padding:6px 10px; border-radius:8px; }
+nav a:hover, nav a[aria-current] { background:var(--card); color:var(--accent); }
+.play-card { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding:16px 20px; margin-bottom:16px; border:1px solid var(--accent); border-radius:12px; text-decoration:none; color:var(--text); }
+.play-card strong { color:var(--accent); }
+html { scroll-behavior:smooth; }
+@media (max-width:480px) { nav { gap:2px; } .bar-top > nav a { padding:6px 7px; font-size:.9rem; } }

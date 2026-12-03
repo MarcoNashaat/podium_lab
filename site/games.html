@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podium Lab Games</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="games.css">
+</head>
+<body>
+<header>
+  <div class="bar-top"><h1>Podium Lab</h1>
+    <nav><a href="index.html">Next race</a><a href="index.html#prediction">Prediction</a><a href="index.html#standings">Standings</a><a href="games.html" aria-current="page">Games</a></nav>
+  </div>
+</header>
+<main>
+  <nav id="tabs" aria-label="Games"></nav>
+  <section id="stage"></section>
+  <section id="records"></section>
+  <noscript><section>The games need JavaScript.</section></noscript>
+</main>
+<footer>
+  <p>Your best scores are saved only in this browser.</p>
+  <p>Unofficial fan site. Not affiliated with or endorsed by Formula 1, the FIA or any team.</p>
+</footer>
+<script src="games/core.js"></script>
+<script src="games/lights.js"></script>
+<script src="games/pit.js"></script>
+<script src="games/hotlap.js"></script>
+<script src="games/overtake.js"></script>
+<script src="games/main.js"></script>
+</body>
+</html>
