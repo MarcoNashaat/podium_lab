@@ -60,7 +60,7 @@ const Core = {
   /** Quiet store link shown under a finished game. */
   merch() {
     return Core.make("a", { className: "merch", textContent: "Box box. Grab the merch ↗", target: "_blank", rel: "noopener",
-      href: "https://www.teepublic.com/lic/6PXuE1c41kI" });
+      href: "https://www.redbubble.com/people/Its-a-me-Marco/shop?anchor=profile" });
   },
   shareButton(text) {
     const b = Core.button("Share result", () => Core.share(text, b));
